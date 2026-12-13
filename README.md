@@ -13,10 +13,6 @@ Yelpy is an app that allows users to view Yelp Restaurants
 - [x] Implement search bar for restaurants
 - [x] Infinite scrolling
 
-
-## App Walkthrough GIF
-
-
 ---
 
 # Yelp Part 1
@@ -31,10 +27,6 @@ Yelpy is an app that allows users to view Yelp Restaurants
 #### BONUS
 - [x] User can view the app on various device sizes and orientations.
 - [x] Run your app on a real device.
-
-## App Walkthrough GIF
- 
-
 
 ### Notes
 Describe any challenges encountered while building the app.
